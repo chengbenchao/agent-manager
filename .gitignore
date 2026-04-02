@@ -1,0 +1,45 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PM2 logs
+.pm2/
+
+# OpenClaw specific (不要上传配置)
+openclaw.json
+credentials/
+*.key
+*.pem
+
+# Backups
+backups/
+*.backup
+*.bak
+
+# Test files (可选)
+test-data/
+coverage/
